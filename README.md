@@ -25,3 +25,7 @@ Press the space bar after each of your moves, and Esc to quit. The arm positions
 - `tic_tac_toe.py`: the vision, the game logic and the arm control
 - `portal/` and `web_robot/`: the start of a Django login portal. It isn't finished or connected to the game.
 - `Final_Project.docx`: my course report
+
+## Credits
+
+The camera calibration and arm setup are adapted from Elephant Robotics' [AiKit sample code](https://github.com/elephantrobotics/aikit_V2). The board detection, game logic and piece placement are mine.
